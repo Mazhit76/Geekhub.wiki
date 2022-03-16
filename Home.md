@@ -16,7 +16,7 @@ rm /usr/local/var/postgres/postmaster.pid
 pg_ctl -D /usr/local/var/postgres start
 Database was created with the folowing settings:
 
-'''
+```
 
 CREATE DATABASE geekhub
 WITH 
@@ -28,7 +28,7 @@ LC_CTYPE = 'ru_RU.utf-8'
 CONNECTION LIMIT = -1
 template=template0;
 
-'''
+```
 
 In mainapp migrations file you need to add following to set GinExtension (for GIN Index):
 from django.contrib.postgres.operations import UnaccentExtension, TrigramExtension, BtreeGinExtension
