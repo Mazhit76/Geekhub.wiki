@@ -15,7 +15,9 @@ If you catch a port error like '...TCP/IP on port 5432?' try to restart postgres
 rm /usr/local/var/postgres/postmaster.pid
 pg_ctl -D /usr/local/var/postgres start
 Database was created with the folowing settings:
+
 '''
+
 CREATE DATABASE geekhub
 WITH 
 OWNER = geekhub
@@ -25,7 +27,9 @@ LC_COLLATE = 'ru_RU.utf-8'
 LC_CTYPE = 'ru_RU.utf-8'
 CONNECTION LIMIT = -1
 template=template0;
+
 '''
+
 In mainapp migrations file you need to add following to set GinExtension (for GIN Index):
 from django.contrib.postgres.operations import UnaccentExtension, TrigramExtension, BtreeGinExtension
 
